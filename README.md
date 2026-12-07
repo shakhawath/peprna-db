@@ -76,8 +76,8 @@ archived figshare snapshot (DOI above).
 
 If you use PepRNA-DB, please cite:
 
-- **Article:** Zhu X, Hossain S. *PepRNA-DB: An experiment-resolved database of
-  peptide-based nucleic-acid delivery.* Journal of Cheminformatics (2026).
-  [DOI to be added on publication]
+- **Article:** Zhu X, Hossain S. *PepRNA-DB: an experiment-resolved database of
+  peptide-based nucleic acid delivery.* Journal of Cheminformatics. 2026;18:203.
+  https://doi.org/10.1186/s13321-026-01354-8
 - **Dataset:** Zhu X, Hossain S. *PepRNA-DB curated dataset and relevance-scoring
   code.* figshare (2026). https://doi.org/10.6084/m9.figshare.32658174
